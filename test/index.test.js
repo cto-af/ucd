@@ -39,7 +39,8 @@ after(async t => {
 test('create', async () => {
   await assert.doesNotReject(() => UCD.create());
   await assert.doesNotReject(() => UCD.create({
-    cacheDir: null, verbose: true,
+    cacheDir: null,
+    verbose: true,
   }));
   const cd = await UCD.create({
     cacheDir: join(cacheDir, 'TEMP', 'DEEP'),

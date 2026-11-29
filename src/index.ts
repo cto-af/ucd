@@ -18,7 +18,8 @@ export type {
   FetchOptions,
   Field,
   FieldDef,
-  Points, Range,
+  Points,
+  Range,
   UCDFile,
 };
 
@@ -217,8 +218,7 @@ export class UCD {
     } else {
       const u = new URL(name, this.#opts.prefix);
 
-      const init: RequestInit = {
-      };
+      const init: RequestInit = {};
       const headers: [string, string][] = [];
       if (opts?.lastModified) {
         headers.push(['if-modified-since', opts.lastModified]);
