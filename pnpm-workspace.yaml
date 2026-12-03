@@ -1,9 +1,7 @@
 allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
-  - glob@14.0.7
+  - hostlocal@3.0.3
 overrides:
-  "tsup@8.5.1>esbuild": 0.28.2
-  "bundle-require@5.1.0>esbuild": 0.28.2
-  glob: ~14.0.7
-  minimatch: ~11.0.9
+  glob: ~15.0.0
+  minimatch: ~11.0.10
