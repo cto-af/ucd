@@ -45,19 +45,19 @@
     "@cto.af/eslint-config": "7.0.6",
     "@cto.af/ncurc": "^0.0.3",
     "@peggyjs/coverage": "^2.0.6",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
     "cpy-cli": "^7.0.0",
     "enhanced-resolve": "^5.27.0",
     "eslint": "^10.15.0",
-    "hostlocal": "^3.0.1",
+    "hostlocal": "^3.0.3",
     "peggy": "^5.1.1",
     "superc8": "^12.7.0",
     "typedoc": "^0.28.20",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.24.0",
   "engines": {
     "node": ">=22"
   }
