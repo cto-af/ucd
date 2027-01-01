@@ -190,8 +190,8 @@ importers:
   .:
     dependencies:
       '@cto.af/log':
-        specifier: 2.0.2
-        version: 2.0.2
+        specifier: 2.0.3
+        version: 2.0.3
       '@cto.af/utils':
         specifier: 2.0.1
         version: 2.0.1
@@ -345,8 +345,8 @@ packages:
     resolution: {integrity: sha512-QSs8dF9xWlM//VrkjWGqF4u0TXHTKtRKis+ujaIAEYPylP3kK5ZLbqxoj8+ZfK6ZxVL/uGB5nlXQ+JZWMfflIg==}
     engines: {node: '>=22'}
 
-  '@cto.af/log@2.0.2':
-    resolution: {integrity: sha512-qPooOBHtJ8FwtpmoC8BOxpQnNrKZR3sq2kgun3Tq8vG43+mzGeb59OwzCelK8RlJTsD3ajZaK9Mm4ub2QcsN1A==}
+  '@cto.af/log@2.0.3':
+    resolution: {integrity: sha512-MnLbikluszoPXujqwCAiVwEtA6QtrSWr9nzpNsVRqL1dAueTiHsAxy7brDhI43tw7kO1Hc0Qnrf0h6Fad6JFrQ==}
     engines: {node: '>=22'}
 
   '@cto.af/ncurc@0.0.3':
@@ -355,6 +355,10 @@ packages:
 
   '@cto.af/utils@2.0.1':
     resolution: {integrity: sha512-xJFFlExeyIiMiUuHYT+u9RGrdVy5IqdUZ0bFSPewS3oCf7E6pgauD3A8ss8XkwAV+izHk1Apac2Pand353hWTQ==}
+    engines: {node: '>=22'}
+
+  '@cto.af/utils@2.1.0':
+    resolution: {integrity: sha512-pdzu9vg2Htt+U6Rq0H5GiJDET4UnpgvXKgKzJxc+jhJvPj4dNLrUqfGAvFyzHK25kaBMj+AJo3LjHxd2fMLPMQ==}
     engines: {node: '>=22'}
 
   '@decimalturn/toml-patch@3.3.5':
@@ -3828,7 +3832,7 @@ snapshots:
 
   '@cto.af/ca@4.0.4(@peculiar/asn1-schema@3.1.0(asn1js@4.1.0))(asn1js@4.1.0)':
     dependencies:
-      '@cto.af/log': 2.0.2
+      '@cto.af/log': 2.0.3
       '@cto.af/utils': 2.0.1
       '@napi-rs/keyring': 2.1.2
       '@peculiar/x509': 3.1.0(@peculiar/asn1-schema@3.1.0(asn1js@4.1.0))(asn1js@4.1.0)
@@ -3855,15 +3859,17 @@ snapshots:
 
   '@cto.af/http-headers@1.0.5': {}
 
-  '@cto.af/log@2.0.2':
+  '@cto.af/log@2.0.3':
     dependencies:
-      '@cto.af/utils': 2.0.1
+      '@cto.af/utils': 2.1.0
       pino: 10.4.0
       pino-pretty: 13.2.0
 
   '@cto.af/ncurc@0.0.3': {}
 
   '@cto.af/utils@2.0.1': {}
+
+  '@cto.af/utils@2.1.0': {}
 
   '@decimalturn/toml-patch@3.3.5': {}
 
@@ -6036,7 +6042,7 @@ snapshots:
     dependencies:
       '@cto.af/ca': 4.0.4(@peculiar/asn1-schema@3.1.0(asn1js@4.1.0))(asn1js@4.1.0)
       '@cto.af/http-headers': 1.0.5
-      '@cto.af/log': 2.0.2
+      '@cto.af/log': 2.0.3
       '@cto.af/utils': 2.0.1
       ansi-html: 0.0.9
       chokidar: 6.0.0
