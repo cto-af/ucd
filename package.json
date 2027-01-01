@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "@cto.af/log": "2.0.2",
-    "@cto.af/utils": "2.0.1"
+    "@cto.af/utils": "2.1.0"
   },
   "devDependencies": {
     "@cto.af/eslint-config": "7.0.6",
